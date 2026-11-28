@@ -1,0 +1,150 @@
+{
+  "uid" : "98973183b48e1c5",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: ]",
+  "fullName" : "ru.praktikum.scooter.OrderCreateTest.orderCanBeCreatedWithColorVariant[Цвет самоката: ]",
+  "historyId" : "d5b5c03c6c774765771600bcb791c920",
+  "time" : {
+    "start" : 1795864495881,
+    "stop" : 1795864496450,
+    "duration" : 569
+  },
+  "description" : "Заказ создаётся для указанного варианта цвета, ответ содержит track",
+  "descriptionHtml" : "<p>Заказ создаётся для указанного варианта цвета, ответ содержит track</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "Заказ создаётся для указанного варианта цвета, ответ содержит track",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создать заказ с цветом самоката: ",
+      "time" : {
+        "start" : 1795864495882,
+        "stop" : 1795864496106,
+        "duration" : 224
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "3947359263cf3177",
+        "name" : "Request",
+        "source" : "3947359263cf3177.html",
+        "type" : "text/html",
+        "size" : 1285
+      }, {
+        "uid" : "c86d494222fa6f3",
+        "name" : "HTTP/1.1 201 Created",
+        "source" : "c86d494222fa6f3.html",
+        "type" : "text/html",
+        "size" : 775
+      } ],
+      "parameters" : [ {
+        "name" : "color",
+        "value" : ""
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    }, {
+      "name" : "Отменить созданный заказ после выполнения теста",
+      "time" : {
+        "start" : 1795864496121,
+        "stop" : 1795864496450,
+        "duration" : 329
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Отменить заказ с track 317983",
+        "time" : {
+          "start" : 1795864496122,
+          "stop" : 1795864496440,
+          "duration" : 318
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ {
+          "uid" : "6e8f5548d77ea41d",
+          "name" : "Request",
+          "source" : "6e8f5548d77ea41d.html",
+          "type" : "text/html",
+          "size" : 311
+        }, {
+          "uid" : "f25768a6877d89c4",
+          "name" : "HTTP/1.1 200 OK",
+          "source" : "f25768a6877d89c4.html",
+          "type" : "text/html",
+          "size" : 768
+        } ],
+        "parameters" : [ {
+          "name" : "track",
+          "value" : "317983"
+        } ],
+        "stepsCount" : 0,
+        "hasContent" : true,
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 2
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 1,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 3,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 4
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.praktikum.scooter"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.praktikum.scooter.OrderCreateTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "orderCanBeCreatedWithColorVariant[Цвет самоката: ]"
+  }, {
+    "name" : "suite",
+    "value" : "ru.praktikum.scooter.OrderCreateTest"
+  }, {
+    "name" : "host",
+    "value" : "mcVik"
+  }, {
+    "name" : "thread",
+    "value" : "6844@mcVik.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "feature",
+    "value" : "Заказы"
+  }, {
+    "name" : "story",
+    "value" : "Создание заказа с разными цветами"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "98973183b48e1c5.json",
+  "parameterValues" : [ ]
+}
