@@ -8,9 +8,11 @@ import io.restassured.response.Response;
 import org.junit.After;
 import org.junit.Test;
 
+import static org.apache.http.HttpStatus.SC_BAD_REQUEST;
+import static org.apache.http.HttpStatus.SC_CONFLICT;
+import static org.apache.http.HttpStatus.SC_CREATED;
+import static org.apache.http.HttpStatus.SC_OK;
 import static org.hamcrest.Matchers.is;
-import static org.hamcrest.Matchers.isEmptyOrNullString;
-import static org.hamcrest.Matchers.not;
 import static org.hamcrest.Matchers.notNullValue;
 
 @Feature("Курьер")
@@ -21,88 +23,94 @@ public class CourierCreateTest {
     private String login;
     private final String password = TestData.COURIER_PASSWORD;
     private boolean courierCreated;
-    private Integer courierId;
 
     @After
     @Step("Удалить тестового курьера после выполнения теста")
     public void tearDown() {
-        if (!courierCreated) return;
-
-        if (courierId == null) {
-            Response loginResponse = client.login(login, password);
-            if (loginResponse.statusCode() == 200) {
-                courierId = loginResponse.path("id");
-            }
+        if (!courierCreated) {
+            return;
         }
 
-        if (courierId != null) {
-            client.delete(courierId)
-                    .then()
-                    .statusCode(200)
-                    .body("ok", is(true));
+        Response loginResponse = client.login(new CourierModel(login, password, null));
+        if (loginResponse.statusCode() == SC_OK) {
+            Integer courierId = loginResponse.path("id");
+            if (courierId != null) {
+                client.delete(courierId)
+                        .then()
+                        .statusCode(SC_OK)
+                        .body("ok", is(true));
+            }
         }
     }
 
-    @Step("Создать курьера и сохранить его id для последующей очистки")
-    private void createCourierAndRememberId() {
-        Response createResponse = client.create(login, password, TestData.COURIER_FIRST_NAME);
-        courierCreated = createResponse.statusCode() == 201;
-        createResponse.then()
-                .statusCode(201)
-                .body("ok", is(true));
+    @Step("Создать курьера")
+    private void createCourier() {
+        Response createResponse = client.create(
+                new CourierModel(login, password, TestData.COURIER_FIRST_NAME)
+        );
 
-        Response loginResponse = client.login(login, password);
-        if (loginResponse.statusCode() == 200) {
-            courierId = loginResponse.path("id");
-        }
-        loginResponse.then()
-                .statusCode(200)
-                .body("id", notNullValue());
+        courierCreated = createResponse.statusCode() == SC_CREATED;
+
+        createResponse.then()
+                .statusCode(SC_CREATED)
+                .body("ok", is(true));
     }
 
     @Test
     @Description("Курьер успешно создаётся с заполненными обязательными полями")
     public void courierCanBeCreated() {
         login = TestData.uniqueLogin();
-        createCourierAndRememberId();
+        createCourier();
     }
 
     @Test
     @Description("Повторная регистрация логина отклоняется")
     public void duplicateCourierLoginIsRejected() {
         login = TestData.uniqueLogin();
-        createCourierAndRememberId();
+        createCourier();
 
-        client.create(login, TestData.COURIER_PASSWORD, TestData.COURIER_FIRST_NAME)
+        client.create(new CourierModel(
+                login,
+                TestData.COURIER_PASSWORD,
+                TestData.COURIER_FIRST_NAME
+        ))
                 .then()
-                .statusCode(409)
-                .body("message", not(isEmptyOrNullString()));
+                .statusCode(SC_CONFLICT)
+                .body("message", is("Этот логин уже используется. Попробуйте другой."));
     }
 
     @Test
     @Description("Создание без логина отклоняется")
     public void createWithoutLoginIsRejected() {
-        client.create(null, TestData.COURIER_PASSWORD, TestData.COURIER_FIRST_NAME)
+        client.create(new CourierModel(
+                null,
+                TestData.COURIER_PASSWORD,
+                TestData.COURIER_FIRST_NAME
+        ))
                 .then()
-                .statusCode(400)
-                .body("message", not(isEmptyOrNullString()));
+                .statusCode(SC_BAD_REQUEST)
+                .body("message", is("Недостаточно данных для создания учетной записи"));
     }
 
     @Test
     @Description("Создание без пароля отклоняется")
     public void createWithoutPasswordIsRejected() {
-        client.create(TestData.uniqueLogin(), null, TestData.COURIER_FIRST_NAME)
+        client.create(new CourierModel(
+                TestData.uniqueLogin(),
+                null,
+                TestData.COURIER_FIRST_NAME
+        ))
                 .then()
-                .statusCode(400)
-                .body("message", not(isEmptyOrNullString()));
+                .statusCode(SC_BAD_REQUEST)
+                .body("message", is("Недостаточно данных для создания учетной записи"));
     }
 
     @Test
     @Description("Создание с пустым объектом отклоняется")
     public void createWithoutAnyFieldsIsRejected() {
-        client.create(null, null, null)
+        client.create(new CourierModel(null, null, null))
                 .then()
-                .statusCode(400)
-                .body("message", not(isEmptyOrNullString()));
+                .statusCode(SC_BAD_REQUEST)
+                .body("message", is("Недостаточно данных для создания учетной записи"));
     }
 }

@@ -1,4 +1,4 @@
-﻿# IDE
+# IDE
 .idea/
 *.iml
 .classpath
@@ -11,7 +11,6 @@
 
 # Allure local files
 /.allure/
-/allure-results/
 
 # OS
 .DS_Store

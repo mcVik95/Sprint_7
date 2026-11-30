@@ -6,6 +6,7 @@ import io.qameta.allure.Story;
 import io.restassured.response.Response;
 import org.junit.Test;
 
+import static org.apache.http.HttpStatus.SC_OK;
 import static org.hamcrest.Matchers.instanceOf;
 import static org.hamcrest.Matchers.notNullValue;
 
@@ -20,7 +21,7 @@ public class OrderListTest {
     public void ordersListIsReturned() {
         Response response = client.getOrders(10, 0);
         response.then()
-                .statusCode(200)
+                .statusCode(SC_OK)
                 .body("orders", notNullValue())
                 .body("orders", instanceOf(java.util.List.class));
     }

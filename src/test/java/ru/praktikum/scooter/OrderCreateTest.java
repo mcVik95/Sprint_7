@@ -13,6 +13,8 @@ import org.junit.runners.Parameterized;
 import java.util.Arrays;
 import java.util.Collection;
 
+import static org.apache.http.HttpStatus.SC_CREATED;
+import static org.apache.http.HttpStatus.SC_OK;
 import static org.hamcrest.Matchers.is;
 import static org.hamcrest.Matchers.notNullValue;
 
@@ -46,7 +48,7 @@ public class OrderCreateTest {
         if (track != null) {
             client.cancel(track)
                     .then()
-                    .statusCode(200)
+                    .statusCode(SC_OK)
                     .body("ok", is(true));
         }
     }
@@ -55,12 +57,12 @@ public class OrderCreateTest {
     @Description("Заказ создаётся для указанного варианта цвета, ответ содержит track")
     public void orderCanBeCreatedWithColorVariant() {
         Response response = client.create(color);
-        if (response.statusCode() == 201) {
+        if (response.statusCode() == SC_CREATED) {
             track = response.path("track");
         }
 
         response.then()
-                .statusCode(201)
+                .statusCode(SC_CREATED)
                 .body("track", notNullValue());
     }
 }
