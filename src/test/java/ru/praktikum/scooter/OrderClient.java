@@ -4,10 +4,9 @@ import io.qameta.allure.Step;
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.response.Response;
 
+import java.util.Arrays;
 import java.util.Collections;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 import static io.restassured.RestAssured.given;
 
@@ -15,24 +14,31 @@ public class OrderClient {
 
     @Step("Создать заказ с цветом самоката: {color}")
     public Response create(String color) {
-        Map<String, Object> body = new HashMap<>();
-        body.put("firstName", TestData.ORDER_FIRST_NAME);
-        body.put("lastName", TestData.ORDER_LAST_NAME);
-        body.put("address", TestData.ORDER_ADDRESS);
-        body.put("metroStation", TestData.ORDER_METRO_STATION);
-        body.put("phone", TestData.uniquePhone());
-        body.put("rentTime", TestData.ORDER_RENT_TIME);
-        body.put("deliveryDate", TestData.deliveryDate());
-        body.put("comment", TestData.ORDER_COMMENT);
+        List<String> colors = null;
+
         if (color != null) {
-            body.put("color", color.isEmpty() ? Collections.emptyList() : List.of(color.split(",")));
+            colors = color.isEmpty()
+                    ? Collections.emptyList()
+                    : Arrays.asList(color.split(","));
         }
+
+        OrderModel order = new OrderModel(
+                TestData.ORDER_FIRST_NAME,
+                TestData.ORDER_LAST_NAME,
+                TestData.ORDER_ADDRESS,
+                TestData.ORDER_METRO_STATION,
+                TestData.uniquePhone(),
+                TestData.ORDER_RENT_TIME,
+                TestData.deliveryDate(),
+                TestData.ORDER_COMMENT,
+                colors
+        );
 
         return given()
                 .baseUri(ApiConfig.BASE_URL)
                 .filter(new AllureRestAssured())
                 .contentType("application/json")
-                .body(body)
+                .body(order)
                 .when()
                 .post("/api/v1/orders");
     }

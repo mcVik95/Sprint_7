@@ -22,7 +22,7 @@
             <version>4.13.2</version>
             <scope>test</scope>
         </dependency>
-        <!-- Jackson is required by REST Assured to serialize Map request bodies as JSON. -->
+        <!-- Jackson serializes Java request models to JSON. -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
