@@ -1,0 +1,204 @@
+{
+  "uid" : "6d46808e38da1411",
+  "name" : "courierCanBeCreated",
+  "fullName" : "ru.praktikum.scooter.CourierCreateTest.courierCanBeCreated",
+  "historyId" : "114b0e5698fcc9299f6b622d03176789",
+  "time" : {
+    "start" : 1795864442256,
+    "stop" : 1795864443096,
+    "duration" : 840
+  },
+  "description" : "Курьер успешно создаётся с заполненными обязательными полями",
+  "descriptionHtml" : "<p>Курьер успешно создаётся с заполненными обязательными полями</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "Курьер успешно создаётся с заполненными обязательными полями",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создать курьера и сохранить его id для последующей очистки",
+      "time" : {
+        "start" : 1795864442256,
+        "stop" : 1795864442708,
+        "duration" : 452
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Отправить запрос на создание курьера",
+        "time" : {
+          "start" : 1795864442257,
+          "stop" : 1795864442446,
+          "duration" : 189
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ {
+          "uid" : "fb13d7e15e03c2ab",
+          "name" : "Request",
+          "source" : "fb13d7e15e03c2ab.html",
+          "type" : "text/html",
+          "size" : 767
+        }, {
+          "uid" : "6fb3986a39d0f59b",
+          "name" : "HTTP/1.1 201 Created",
+          "source" : "6fb3986a39d0f59b.html",
+          "type" : "text/html",
+          "size" : 768
+        } ],
+        "parameters" : [ {
+          "name" : "login",
+          "value" : "qa_e5a9a25de289"
+        }, {
+          "name" : "password",
+          "value" : "pass123"
+        }, {
+          "name" : "firstName",
+          "value" : "TestCourier"
+        } ],
+        "stepsCount" : 0,
+        "hasContent" : true,
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 2
+      }, {
+        "name" : "Отправить запрос на авторизацию курьера",
+        "time" : {
+          "start" : 1795864442455,
+          "stop" : 1795864442692,
+          "duration" : 237
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ {
+          "uid" : "c33ad10a2cee843e",
+          "name" : "Request",
+          "source" : "c33ad10a2cee843e.html",
+          "type" : "text/html",
+          "size" : 675
+        }, {
+          "uid" : "279920ac8dacee76",
+          "name" : "HTTP/1.1 200 OK",
+          "source" : "279920ac8dacee76.html",
+          "type" : "text/html",
+          "size" : 771
+        } ],
+        "parameters" : [ {
+          "name" : "login",
+          "value" : "qa_e5a9a25de289"
+        }, {
+          "name" : "password",
+          "value" : "pass123"
+        } ],
+        "stepsCount" : 0,
+        "hasContent" : true,
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 2
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 2,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 4
+    }, {
+      "name" : "Удалить тестового курьера после выполнения теста",
+      "time" : {
+        "start" : 1795864442709,
+        "stop" : 1795864443096,
+        "duration" : 387
+      },
+      "status" : "passed",
+      "steps" : [ {
+        "name" : "Удалить курьера с id 833203",
+        "time" : {
+          "start" : 1795864442709,
+          "stop" : 1795864443087,
+          "duration" : 378
+        },
+        "status" : "passed",
+        "steps" : [ ],
+        "attachments" : [ {
+          "uid" : "981d9425156e5d9f",
+          "name" : "Request",
+          "source" : "981d9425156e5d9f.html",
+          "type" : "text/html",
+          "size" : 293
+        }, {
+          "uid" : "252b4ea73f096927",
+          "name" : "HTTP/1.1 200 OK",
+          "source" : "252b4ea73f096927.html",
+          "type" : "text/html",
+          "size" : 767
+        } ],
+        "parameters" : [ {
+          "name" : "courierId",
+          "value" : "833203"
+        } ],
+        "stepsCount" : 0,
+        "hasContent" : true,
+        "shouldDisplayMessage" : false,
+        "attachmentsCount" : 2
+      } ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 1,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 5,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 6
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.praktikum.scooter"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.praktikum.scooter.CourierCreateTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "courierCanBeCreated"
+  }, {
+    "name" : "suite",
+    "value" : "ru.praktikum.scooter.CourierCreateTest"
+  }, {
+    "name" : "host",
+    "value" : "mcVik"
+  }, {
+    "name" : "thread",
+    "value" : "6844@mcVik.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "feature",
+    "value" : "Курьер"
+  }, {
+    "name" : "story",
+    "value" : "Создание курьера"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "6d46808e38da1411.json",
+  "parameterValues" : [ ]
+}

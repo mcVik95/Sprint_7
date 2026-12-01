@@ -1,0 +1,161 @@
+[ {
+  "uid" : "5f8c20873d30231c",
+  "name" : "loginWithoutPasswordIsRejected",
+  "time" : {
+    "start" : 1795864446583,
+    "stop" : 1795864494336,
+    "duration" : 47753
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "98973183b48e1c5",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: ]",
+  "time" : {
+    "start" : 1795864495881,
+    "stop" : 1795864496450,
+    "duration" : 569
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5750e0e01226d04b",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: GREY]",
+  "time" : {
+    "start" : 1795864494876,
+    "stop" : 1795864495392,
+    "duration" : 516
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ee65af4962e66a37",
+  "name" : "courierCanLogin",
+  "time" : {
+    "start" : 1795864443105,
+    "stop" : 1795864444016,
+    "duration" : 911
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6d46808e38da1411",
+  "name" : "courierCanBeCreated",
+  "time" : {
+    "start" : 1795864442256,
+    "stop" : 1795864443096,
+    "duration" : 840
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "dbcf0946758a68ed",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: BLACK,GREY]",
+  "time" : {
+    "start" : 1795864495393,
+    "stop" : 1795864495879,
+    "duration" : 486
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eb833f530334b752",
+  "name" : "createWithoutAnyFieldsIsRejected",
+  "time" : {
+    "start" : 1795864441825,
+    "stop" : 1795864442044,
+    "duration" : 219
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "4661bb114315bf7c",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: BLACK]",
+  "time" : {
+    "start" : 1795864494351,
+    "stop" : 1795864494874,
+    "duration" : 523
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "c2e957b85849db30",
+  "name" : "createWithoutLoginIsRejected",
+  "time" : {
+    "start" : 1795864442046,
+    "stop" : 1795864442253,
+    "duration" : 207
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2eac3ad61fd8711",
+  "name" : "duplicateCourierLoginIsRejected",
+  "time" : {
+    "start" : 1795864410896,
+    "stop" : 1795864441821,
+    "duration" : 30925
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ca1e60e307b6e94b",
+  "name" : "loginWithoutLoginIsRejected",
+  "time" : {
+    "start" : 1795864444925,
+    "stop" : 1795864445785,
+    "duration" : 860
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "cd9744949fea1629",
+  "name" : "ordersListIsReturned",
+  "time" : {
+    "start" : 1795864497049,
+    "stop" : 1795864512867,
+    "duration" : 15818
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7117d64d7ac95550",
+  "name" : "createWithoutPasswordIsRejected",
+  "time" : {
+    "start" : 1795864399179,
+    "stop" : 1795864410837,
+    "duration" : 11658
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "e0d0981ae2a3e42b",
+  "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: null]",
+  "time" : {
+    "start" : 1795864496457,
+    "stop" : 1795864497046,
+    "duration" : 589
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "afbb046a546037c5",
+  "name" : "unknownCourierIsRejected",
+  "time" : {
+    "start" : 1795864445787,
+    "stop" : 1795864446581,
+    "duration" : 794
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ed090bdd7d779067",
+  "name" : "wrongPasswordIsRejected",
+  "time" : {
+    "start" : 1795864444017,
+    "stop" : 1795864444922,
+    "duration" : 905
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

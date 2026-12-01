@@ -1,0 +1,237 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Курьер",
+    "children" : [ {
+      "name" : "Создание курьера",
+      "children" : [ {
+        "name" : "createWithoutPasswordIsRejected",
+        "uid" : "7117d64d7ac95550",
+        "parentUid" : "369c54c2cd8acbebde4563ba371d8f4c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864399179,
+          "stop" : 1795864410837,
+          "duration" : 11658
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "duplicateCourierLoginIsRejected",
+        "uid" : "2eac3ad61fd8711",
+        "parentUid" : "369c54c2cd8acbebde4563ba371d8f4c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864410896,
+          "stop" : 1795864441821,
+          "duration" : 30925
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "createWithoutAnyFieldsIsRejected",
+        "uid" : "eb833f530334b752",
+        "parentUid" : "369c54c2cd8acbebde4563ba371d8f4c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864441825,
+          "stop" : 1795864442044,
+          "duration" : 219
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "createWithoutLoginIsRejected",
+        "uid" : "c2e957b85849db30",
+        "parentUid" : "369c54c2cd8acbebde4563ba371d8f4c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864442046,
+          "stop" : 1795864442253,
+          "duration" : 207
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "courierCanBeCreated",
+        "uid" : "6d46808e38da1411",
+        "parentUid" : "369c54c2cd8acbebde4563ba371d8f4c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864442256,
+          "stop" : 1795864443096,
+          "duration" : 840
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "369c54c2cd8acbebde4563ba371d8f4c"
+    }, {
+      "name" : "Авторизация курьера",
+      "children" : [ {
+        "name" : "courierCanLogin",
+        "uid" : "ee65af4962e66a37",
+        "parentUid" : "0797199f0c09bccd74867ca0c460c5ce",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864443105,
+          "stop" : 1795864444016,
+          "duration" : 911
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "wrongPasswordIsRejected",
+        "uid" : "ed090bdd7d779067",
+        "parentUid" : "0797199f0c09bccd74867ca0c460c5ce",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864444017,
+          "stop" : 1795864444922,
+          "duration" : 905
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "loginWithoutLoginIsRejected",
+        "uid" : "ca1e60e307b6e94b",
+        "parentUid" : "0797199f0c09bccd74867ca0c460c5ce",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864444925,
+          "stop" : 1795864445785,
+          "duration" : 860
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "unknownCourierIsRejected",
+        "uid" : "afbb046a546037c5",
+        "parentUid" : "0797199f0c09bccd74867ca0c460c5ce",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864445787,
+          "stop" : 1795864446581,
+          "duration" : 794
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "loginWithoutPasswordIsRejected",
+        "uid" : "5f8c20873d30231c",
+        "parentUid" : "0797199f0c09bccd74867ca0c460c5ce",
+        "status" : "failed",
+        "time" : {
+          "start" : 1795864446583,
+          "stop" : 1795864494336,
+          "duration" : 47753
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "0797199f0c09bccd74867ca0c460c5ce"
+    } ],
+    "uid" : "15b78b92707f075772ec0c5585d89333"
+  }, {
+    "name" : "Заказы",
+    "children" : [ {
+      "name" : "Создание заказа с разными цветами",
+      "children" : [ {
+        "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: BLACK]",
+        "uid" : "4661bb114315bf7c",
+        "parentUid" : "3d168c6d0660f0227929560c1cafe5f8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864494351,
+          "stop" : 1795864494874,
+          "duration" : 523
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: GREY]",
+        "uid" : "5750e0e01226d04b",
+        "parentUid" : "3d168c6d0660f0227929560c1cafe5f8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864494876,
+          "stop" : 1795864495392,
+          "duration" : 516
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: BLACK,GREY]",
+        "uid" : "dbcf0946758a68ed",
+        "parentUid" : "3d168c6d0660f0227929560c1cafe5f8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864495393,
+          "stop" : 1795864495879,
+          "duration" : 486
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: ]",
+        "uid" : "98973183b48e1c5",
+        "parentUid" : "3d168c6d0660f0227929560c1cafe5f8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864495881,
+          "stop" : 1795864496450,
+          "duration" : 569
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "orderCanBeCreatedWithColorVariant[Цвет самоката: null]",
+        "uid" : "e0d0981ae2a3e42b",
+        "parentUid" : "3d168c6d0660f0227929560c1cafe5f8",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864496457,
+          "stop" : 1795864497046,
+          "duration" : 589
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "3d168c6d0660f0227929560c1cafe5f8"
+    }, {
+      "name" : "Получение списка заказов",
+      "children" : [ {
+        "name" : "ordersListIsReturned",
+        "uid" : "cd9744949fea1629",
+        "parentUid" : "5f0b9d59e16ad9fd9520926810796c59",
+        "status" : "passed",
+        "time" : {
+          "start" : 1795864497049,
+          "stop" : 1795864512867,
+          "duration" : 15818
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "5f0b9d59e16ad9fd9520926810796c59"
+    } ],
+    "uid" : "7f34a8eba6669f5e03e0b0dde599a17e"
+  } ]
+}

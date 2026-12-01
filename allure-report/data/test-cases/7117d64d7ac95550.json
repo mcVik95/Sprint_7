@@ -1,0 +1,126 @@
+{
+  "uid" : "7117d64d7ac95550",
+  "name" : "createWithoutPasswordIsRejected",
+  "fullName" : "ru.praktikum.scooter.CourierCreateTest.createWithoutPasswordIsRejected",
+  "historyId" : "17ffafd90ff79de948234d6e6ac163c6",
+  "time" : {
+    "start" : 1795864399179,
+    "stop" : 1795864410837,
+    "duration" : 11658
+  },
+  "description" : "Создание без пароля отклоняется",
+  "descriptionHtml" : "<p>Создание без пароля отклоняется</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "Создание без пароля отклоняется",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправить запрос на создание курьера",
+      "time" : {
+        "start" : 1795864399209,
+        "stop" : 1795864410182,
+        "duration" : 10973
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "ff955cb8253dd8b9",
+        "name" : "Request",
+        "source" : "ff955cb8253dd8b9.html",
+        "type" : "text/html",
+        "size" : 673
+      }, {
+        "uid" : "450cc7963bbb517b",
+        "name" : "HTTP/1.1 400 Bad Request",
+        "source" : "450cc7963bbb517b.html",
+        "type" : "text/html",
+        "size" : 899
+      } ],
+      "parameters" : [ {
+        "name" : "login",
+        "value" : "qa_9c6d773b4d7d"
+      }, {
+        "name" : "password",
+        "value" : "null"
+      }, {
+        "name" : "firstName",
+        "value" : "TestCourier"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    }, {
+      "name" : "Удалить тестового курьера после выполнения теста",
+      "time" : {
+        "start" : 1795864410834,
+        "stop" : 1795864410834,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "stepsCount" : 0,
+      "hasContent" : false,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 2,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 2
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.praktikum.scooter"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.praktikum.scooter.CourierCreateTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "createWithoutPasswordIsRejected"
+  }, {
+    "name" : "suite",
+    "value" : "ru.praktikum.scooter.CourierCreateTest"
+  }, {
+    "name" : "host",
+    "value" : "mcVik"
+  }, {
+    "name" : "thread",
+    "value" : "6844@mcVik.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "feature",
+    "value" : "Курьер"
+  }, {
+    "name" : "story",
+    "value" : "Создание курьера"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "7117d64d7ac95550.json",
+  "parameterValues" : [ ]
+}

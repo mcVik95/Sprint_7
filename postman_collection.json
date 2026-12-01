@@ -1,0 +1,131 @@
+{
+  "info": {
+    "_postman_id": "32ff0d65-841d-4567-b04d-385e438b9035",
+    "name": "Samokat_YP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "47469535",
+    "_collection_link": "https://go.postman.co/collection/47469535-32ff0d65-841d-4567-b04d-385e438b9035?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Создание курьера",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"login\": \"mc_vik_95\",\r\n    \"password\": \"1234\",\r\n    \"firstName\": \"Vovka\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{server_url_scooter}}/api/v1/courier",
+          "host": [
+            "{{server_url_scooter}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "courier"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Авторизация курьера в системе",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"login\": \"mc_vik_95\",\r\n    \"password\": \"1234\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{server_url_scooter}}/api/v1/courier/login",
+          "host": [
+            "{{server_url_scooter}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "courier",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Создание заказа",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"firstName\": \"Inna\",\r\n    \"lastName\": \"Okulova\",\r\n    \"address\": \"Krupskoy, 85\",\r\n    \"metroStation\": 4,\r\n    \"phone\": \"+7 800 355 35 35\",\r\n    \"rentTime\": 3,\r\n    \"deliveryDate\": \"2026-11-25\",\r\n    \"comment\": \"Fast, please!\",\r\n    \"color\": [\r\n        \"GREY\", \"BLACK\"\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{server_url_scooter}}/api/v1/orders",
+          "host": [
+            "{{server_url_scooter}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Получение списка заказов",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{server_url_scooter}}/api/v1/orders?limit=10&page=0",
+          "host": [
+            "{{server_url_scooter}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "orders"
+          ],
+          "query": [
+            {
+              "key": "limit",
+              "value": "10"
+            },
+            {
+              "key": "page",
+              "value": "0"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "server_url_scooter",
+      "value": "https://qa-scooter.praktikum-services.ru"
+    }
+  ]
+}
